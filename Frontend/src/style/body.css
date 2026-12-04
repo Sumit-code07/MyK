@@ -1,0 +1,45 @@
+
+
+.hero {
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+    /* border: 2px solid black; */
+}
+/* Left Side */
+.hero-content {
+    width: 60%;
+    text-align: left;
+}
+.hero-content h2 {
+    font-size: 40px;
+    color: black;
+}
+
+.hero-content h3 {
+    font-size: 24px;
+    color: #800020;
+    margin-top: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #d45060;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* Right Side */
+.hero-ads{ 
+    width: 40%;
+    min-height: 250px;
+    border: 1px dashed #800020;
+    border-radius: 10px;
+    margin-left: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
